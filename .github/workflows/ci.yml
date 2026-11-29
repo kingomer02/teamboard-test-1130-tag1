@@ -18,3 +18,4 @@ jobs:
         working-directory: backend
       - run: npm run build
         working-directory: backend
+      - run: docker compose config
