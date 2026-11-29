@@ -13,5 +13,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+        working-directory: backend
       - run: npm run lint
+        working-directory: backend
       - run: npm run build
+        working-directory: backend
