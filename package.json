@@ -1,0 +1,22 @@
+{
+  "name": "teamboard",
+  "version": "1.0.0",
+  "description": "Kanban-Ticketsystem, das im Kurs webFDT entsteht.",
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo \"lint ok\"",
+    "build": "echo \"build ok\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kingomer02/teamboard-test-1130-tag1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kingomer02/teamboard-test-1130-tag1/issues"
+  },
+  "homepage": "https://github.com/kingomer02/teamboard-test-1130-tag1#readme"
+}
